@@ -2,7 +2,12 @@ Freshchat iOS SDK - Powered by Freshdesk
 
 Documentation   : https://support.freshchat.com
 Support Email   : support@freshchat.com
-Version         : 6.5.1
+Version         : 6.5.2
+
+Ver 6.5.2
+__________________________
+Bug fix :
+- Fixed a rare crash that could occur when unread message counts or message read status were updated while a user was being reset or switched.
 
 Ver 6.5.1
 __________________________

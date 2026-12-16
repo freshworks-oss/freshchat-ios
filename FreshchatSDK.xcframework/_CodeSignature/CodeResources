@@ -1923,7 +1923,7 @@
 		</data>
 		<key>ios-arm64/FreshchatSDK.framework/FreshchatSDK</key>
 		<data>
-		Uug3x7Uz0TnLCw2wdAi7Z9NCNSM=
+		9l3qm+6DG6UrfSlWCh2FLpQY7ao=
 		</data>
 		<key>ios-arm64/FreshchatSDK.framework/Headers/FreshchatSDK-Swift.h</key>
 		<data>
@@ -3892,7 +3892,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreshchatSDK.framework/FreshchatSDK</key>
 		<data>
-		mjrRZIOmWsd5tiUEp8oPtv05DQ0=
+		+2bj+/YMdkJaIUoQVFNobrRpnwg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreshchatSDK.framework/Headers/FreshchatSDK-Swift.h</key>
 		<data>
@@ -9225,11 +9225,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			Uug3x7Uz0TnLCw2wdAi7Z9NCNSM=
+			9l3qm+6DG6UrfSlWCh2FLpQY7ao=
 			</data>
 			<key>hash2</key>
 			<data>
-			PHghkmG+JKJ75bYaux+gx6sUihxYzw8s4qq3OBA5Gaw=
+			zATJG3tDq3seEmOYtEQnMfCysWeIzSI/nXua8m+woUw=
 			</data>
 		</dict>
 		<key>ios-arm64/FreshchatSDK.framework/Headers/FreshchatSDK-Swift.h</key>
@@ -14628,11 +14628,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			mjrRZIOmWsd5tiUEp8oPtv05DQ0=
+			+2bj+/YMdkJaIUoQVFNobrRpnwg=
 			</data>
 			<key>hash2</key>
 			<data>
-			VvsklJvCU5mC7M3HzAakpUQPVqIqJwmu66A5/oJvBrM=
+			E57zmxtopE9ffBqQZTNPkSByyfEeO4K//u7ltMVfweQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FreshchatSDK.framework/Headers/FreshchatSDK-Swift.h</key>
