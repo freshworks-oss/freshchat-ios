@@ -1356,6 +1356,8 @@
 			<string>16.0f</string>
 			<key>textColor</key>
 			<string>#0079FF</string>
+			<key>hideLiquidGlassBackground</key>
+			<false/>
 		</dict>
 		<key>NavigationBarStyle</key>
 		<dict>
