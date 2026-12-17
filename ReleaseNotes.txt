@@ -2,7 +2,12 @@ Freshchat iOS SDK - Powered by Freshdesk
 
 Documentation   : https://support.freshchat.com
 Support Email   : support@freshchat.com
-Version         : 6.5.2
+Version         : 6.5.3
+
+Ver 6.5.3
+__________________________
+Enhancement :
+- Added the hideLiquidGlassBackground theme option to remove the iOS 26+ Liquid Glass background behind Freshchat navigation bar buttons.
 
 Ver 6.5.2
 __________________________
